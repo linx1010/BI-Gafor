@@ -1,0 +1,78 @@
+
+
+  <div class="po-row">
+
+    <!-- ===================== -->
+    <!-- COLUNA 1 (ESQUERDA)   -->
+    <!-- ===================== -->
+    <div class="po-md-6 po-sm-12">
+
+      <!-- Donut -->
+      <po-widget p-title="Distribuição Geral">
+        <po-chart
+          [p-type]="chartTypeDonut"
+          [p-series]="donutSeries">
+        </po-chart>
+      </po-widget>
+
+      <!-- Stacked horizontal -->
+      <po-widget p-title="Evolução Geral - Últimos 6 Meses" class="po-mt-3">
+        <po-chart
+          [p-type]="chartTypeBar"
+          [p-categories]="evolucaoStackedCategories"
+          [p-series]="evolucaoStackedSeries"
+          [p-options]="stackedOptions"
+          [p-height]="400">
+        </po-chart>
+      </po-widget>
+
+    </div>
+
+    <!-- ===================== -->
+    <!-- COLUNA 2 (DIREITA)    -->
+    <!-- ===================== -->
+    <div class="po-md-6 po-sm-12">
+
+      <!-- Texto + Gauge -->
+      <div class="po-row">
+
+       
+
+        <div class="po-lg-12">
+          <po-widget p-title="Eficiência">
+            <po-gauge
+              [p-value]="gauge.value"
+              [p-ranges]="gauge.ranges">
+            </po-gauge>
+          </po-widget>
+        </div>
+
+      </div>
+
+      <!-- Gráfico combinado -->
+      <po-widget p-title="Total de Manutenções x Mediana" class="po-mt-3">
+        <po-chart
+          [p-type]="chartTypeBar"
+          [p-categories]="graficoCombinadoCategories"
+          [p-series]="graficoCombinadoSeries">
+        </po-chart>
+      </po-widget>
+
+     
+
+    </div>
+     <!-- Mini gráficos terceira linha-->
+      <div class="po-row po-mt-3">
+        <div *ngFor="let g of miniGraficos" class="po-md-4 po-sm-12">
+          <po-widget [p-title]="g.title">
+            <po-chart
+              [p-type]="chartTypeLine"
+              [p-categories]="g.categories"
+              [p-series]="g.series">
+            </po-chart>
+          </po-widget>
+        </div>
+      </div>
+
+  </div>
+

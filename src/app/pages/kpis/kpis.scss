@@ -1,0 +1,25 @@
+.kpi-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.kpi {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 0;
+  text-align: center;
+}
+
+.kpi.success { color: #0a7a0a; }
+.kpi.warning { color: #d98e00; }
+.kpi.danger  { color: #c00000; }
+.kpi.neutral { color: #444; }
+.kpi.info    { color: #0070c0; }
+.danger { color: #d9534f; }
+.warning { color: #f0ad4e; }
+.success { color: #5cb85c; }
+.neutral { color: #777; }
+.info { color: #0275d8; }
+

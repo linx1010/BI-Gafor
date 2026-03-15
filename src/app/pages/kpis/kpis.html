@@ -1,0 +1,73 @@
+<div class="po-row" style="row-gap: 1rem">
+
+  <!-- Linha 1 -->
+  <div class="po-row" style="row-gap: 1rem">
+
+    <po-widget class="po-lg-4 po-md-6 po-sm-12"
+      p-title="Preventivas Vencidas"
+      p-tag="Crítico"
+      p-tag-icon="po-icon-warning"
+      [p-height]="150">
+      <div class="po-font-display po-text-center danger">
+        {{ kpis.preventivasVencidas }}
+      </div>
+    </po-widget>
+
+    <po-widget class="po-lg-4 po-md-6 po-sm-12"
+      p-title="Preventivas Próximas"
+      p-tag="Atenção"
+      p-tag-icon="po-icon-info"
+      [p-height]="150">
+      <div class="po-font-display po-text-center warning">
+        {{ kpis.preventivasProximas }}
+      </div>
+    </po-widget>
+
+    <po-widget class="po-lg-4 po-md-6 po-sm-12"
+      p-title="Preventivas OK"
+      p-tag="OK"
+      p-tag-icon="po-icon-ok"
+      [p-height]="150">
+      <div class="po-font-display po-text-center success">
+        {{ kpis.preventivasOk }}
+      </div>
+    </po-widget>
+
+  </div>
+
+  <!-- Linha 2 -->
+  <div class="po-row" style="row-gap: 1rem">
+
+    <po-widget class="po-lg-4 po-md-6 po-sm-12"
+      p-title="Bloqueadas (Farol Preto)"
+      p-tag="Bloqueado"
+      p-tag-icon="po-icon-lock"
+      [p-height]="150">
+      <div class="po-font-display po-text-center neutral">
+        {{ kpis.preventivasBloqueadas }}
+      </div>
+    </po-widget>
+
+    <po-widget class="po-lg-4 po-md-6 po-sm-12"
+      p-title="OS Pendentes"
+      p-tag="Pendentes"
+      p-tag-icon="po-icon-clock"
+      [p-height]="150">
+      <div class="po-font-display po-text-center info">
+        {{ kpis.osPendentes }}
+      </div>
+    </po-widget>
+
+    <po-widget class="po-lg-4 po-md-6 po-sm-12"
+      p-title="Preventivas de Pneus"
+      p-tag="Pneus"
+      p-tag-icon="po-icon-car"
+      [p-height]="150">
+      <div class="po-font-display po-text-center info">
+        {{ kpis.preventivasPneus }}
+      </div>
+    </po-widget>
+
+  </div>
+
+</div>

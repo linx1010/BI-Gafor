@@ -1,0 +1,19 @@
+<po-table 
+  [p-items]="itens"
+  [p-columns]="columns"
+  [p-hide-table-search]="false"
+  [p-sort]="true"
+  [p-striped]="true"
+
+  >
+
+  <ng-template 
+  p-table-column-template let-item
+  >
+    <po-tag 
+      [p-type]="getTagType(item.prioridade)"
+      [p-label]="item.prioridade.toUpperCase()">
+    </po-tag>
+  </ng-template>
+
+</po-table>
